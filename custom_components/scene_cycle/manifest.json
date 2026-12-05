@@ -1,0 +1,13 @@
+{
+  "domain": "scene_cycle",
+  "name": "Scene Cycle",
+  "codeowners": ["@yannikwirbs"],
+  "config_flow": true,
+  "documentation": "https://github.com/yannikwirbs/ha-scene-cycle",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/yannikwirbs/ha-scene-cycle/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

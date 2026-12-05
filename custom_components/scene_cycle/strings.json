@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Scene Cycle has nothing to set up here. Scenes join through their labels: \"Scene: Cycle\" for normal scenes, \"At: <time>\" and \"From: <time>\" for scheduled ones."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Scene Cycle is already set up."
+    }
+  },
+  "issues": {
+    "time_label": {
+      "title": "Scene time label: {name}",
+      "description": "Scene \"{name}\" ({entity_id}) {message}"
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "all": "Scene valid now, then normal scenes",
+        "scheduled": "All scheduled scenes",
+        "normal": "Normal scenes only"
+      }
+    }
+  },
+  "services": {
+    "cycle": {
+      "name": "Cycle scenes",
+      "description": "One press of a scene button for an area. A press shortly after the last scene change goes to the next scene. Otherwise it starts the first scene when all lights are off; with lights on it switches the area off, or, if switching off is not allowed, starts the first scene (the second if the first is already on).",
+      "fields": {
+        "area": {
+          "name": "Area",
+          "description": "The area whose scenes to cycle."
+        },
+        "mode": {
+          "name": "Mode",
+          "description": "Which scenes the button steps through."
+        },
+        "allow_off": {
+          "name": "Allow off",
+          "description": "Whether a press after the cycle window switches the area off."
+        },
+        "transition": {
+          "name": "Transition",
+          "description": "Transition time when a scene starts."
+        }
+      }
+    },
+    "evaluate": {
+      "name": "Evaluate scenes",
+      "description": "Returns the scene order of an area (or of all areas with scenes): scheduled scenes, the one valid now, the one switched on by its At time, normal scenes and label problems.",
+      "fields": {
+        "area": {
+          "name": "Area",
+          "description": "Area to evaluate. Leave empty for all areas."
+        }
+      }
+    }
+  }
+}
