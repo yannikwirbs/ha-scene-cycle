@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "description": "Scene Cycle has nothing to set up here. Scenes join through their labels: \"Scene: Cycle\" for normal scenes, \"At: <time>\" and \"From: <time>\" for scheduled ones."
+        "description": "Scene Cycle has nothing to set up here. Scenes join through their labels: \"Scene: Cycle\" for normal scenes, \"At: HH:MM\" and \"From: HH:MM\" for scheduled ones."
       }
     },
     "abort": {
